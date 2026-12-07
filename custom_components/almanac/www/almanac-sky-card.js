@@ -536,7 +536,7 @@ main [hidden]{display:none!important}
 .cal div.t{color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);background:var(--panel)}
 .cal div.k{color:var(--ink);font-weight:600}
 @container(min-width:1100px){@media(min-height:680px){
-.shell{height:calc(100dvh - var(--header-height,56px));min-height:0;padding:14px clamp(16px,2.2vw,36px) 16px}
+.shell{height:calc(100dvh - var(--header-height,56px));min-height:0;overflow-y:auto;padding:14px clamp(16px,2.2vw,36px) 16px}
 main{height:100%;display:flex;flex-direction:column}
 h1{font-size:calc(clamp(22px,2.3vw,34px) * var(--text-scale));max-width:none;margin:8px 0 4px}
 .sub{margin:0 0 6px}.hint{display:none}
